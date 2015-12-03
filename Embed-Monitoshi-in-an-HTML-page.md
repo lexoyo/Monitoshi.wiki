@@ -1,0 +1,1 @@
+Embed Monitoshi in your website, and give your visitors an opportunity of monitoring their websites.
