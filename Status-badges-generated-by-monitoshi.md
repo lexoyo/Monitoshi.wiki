@@ -1,7 +1,11 @@
 When you add a new monitor, e.g. when you [enter your email and an URL here](https://monitoshi.com/app/), Monitoshi will confirm that it is looking after your website by sending you an email which looks like this:
 
-> Title: Monitor Created
-> Content:
+Title: 
+
+> Monitor Created
+
+Content:
+
 > This is an email to confirm that Monitoshi will warn you by email when https://yoursite.com/ is down.
 > 
 > If you want TO DELETE it one day, and prevent Monitoshi to monitor this website, follow this link: http://monitoshi.lexoyo.me/monitor/oiadjazdiohjoiduz/del
